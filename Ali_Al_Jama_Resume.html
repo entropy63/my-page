@@ -51,7 +51,10 @@
   li{margin-bottom:2px;}
   .skills-grid{display:grid;grid-template-columns:max-content 1fr;gap:3px 14px;}
   .skills-grid .k{font-weight:700;color:var(--ink);}
+  .back{display:block;max-width:8.27in;margin:20px auto 0;font-family:"JetBrains Mono",Consolas,monospace;font-size:13px;color:#1f4e79;text-decoration:none;}
+  .back:hover{text-decoration:underline;}
   @media print{
+    .back{display:none;}
     body{background:#fff;font-size:10.1pt;}
     .page{margin:0;box-shadow:none;max-width:none;padding:0.35in 0.5in;}
     @page{size:A4;margin:0;}
@@ -59,6 +62,7 @@
 </style>
 </head>
 <body>
+<a class="back" href="index.html">← cd ../portfolio</a>
 <div class="page">
   <header>
     <h1>Ali Ahmad Al Jama</h1>
