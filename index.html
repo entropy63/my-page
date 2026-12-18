@@ -87,6 +87,10 @@
   .shot:hover{border-color:var(--accent);transform:translateY(-2px);}
   .shot svg,.shot img{display:block;width:100%;height:auto;}
   .shot svg text{font-family:var(--mono);}
+  .shot-tabs{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-top:1px solid var(--line);}
+  .shot-tabs button{font:inherit;font-family:var(--mono);font-size:12px;color:var(--muted);background:transparent;border:1px solid var(--line-2);border-radius:4px;padding:6px 12px;min-height:36px;cursor:pointer;}
+  .shot-tabs button:hover{color:var(--ink);border-color:var(--muted);}
+  .shot-tabs button[aria-selected="true"]{color:var(--bg);background:var(--accent);border-color:var(--accent);font-weight:600;}
   .shot figcaption{padding:8px 14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--muted);}
 
   /* PACKAGE.JSON */
@@ -186,7 +190,11 @@
         <li class="commit">
           <div class="meta"><span class="hash">a3f9c21</span> · <span class="ref">v1.0 · completed</span> · 2026</div>
           <h3>StockFlow: inventory and sales ERP (full-stack)</h3>
-          <figure class="shot"><img src="images/stockflow-dashboard.webp" width="1280" height="800" loading="lazy" alt="Screenshot of the StockFlow dashboard showing inventory value, open orders, unpaid invoices and low-stock items"><figcaption>preview · screenshot of the running app</figcaption></figure>
+          <figure class="shot gallery">
+            <img src="images/stockflow-dashboard.webp" width="1280" height="800" loading="lazy" alt="Dashboard with inventory value, open orders, unpaid invoices and low-stock items">
+            <div class="shot-tabs" role="tablist" aria-label="StockFlow screenshots"><button type="button" role="tab" aria-selected="true" data-src="images/stockflow-dashboard.webp" data-alt="Dashboard with inventory value, open orders, unpaid invoices and low-stock items">Dashboard</button><button type="button" role="tab" aria-selected="false" data-src="images/stockflow-products.webp" data-alt="Product catalog with SKUs, cost and sell prices and reorder points">Products</button><button type="button" role="tab" aria-selected="false" data-src="images/stockflow-stock.webp" data-alt="Stock balances per warehouse with the movement ledger">Stock</button><button type="button" role="tab" aria-selected="false" data-src="images/stockflow-sales.webp" data-alt="Sales orders with customer, status and total">Sales orders</button><button type="button" role="tab" aria-selected="false" data-src="images/stockflow-invoices.webp" data-alt="Invoices with issued and paid status">Invoices</button></div>
+            <figcaption>preview · screenshots of the running app</figcaption>
+          </figure>
           <ul>
             <li>Completed the system end to end, delivering both the back end and the web front end for managing inventory and sales.</li>
             <li>REST API for small-business inventory, built with a layered route → controller → service → repository architecture.</li>
@@ -364,6 +372,15 @@
       });
     });
   })();
+
+  // StockFlow screenshot gallery
+  document.querySelectorAll('.gallery').forEach(function(g){
+    var img=g.querySelector('img'),tabs=g.querySelectorAll('[role=tab]');
+    tabs.forEach(function(t){t.addEventListener('click',function(){
+      tabs.forEach(function(o){o.setAttribute('aria-selected',o===t?'true':'false');});
+      img.src=t.dataset.src;img.alt=t.dataset.alt;
+    });});
+  });
 </script>
 </body>
 </html>
