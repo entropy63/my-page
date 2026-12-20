@@ -12,11 +12,11 @@
 
 <br>
 
-### ✨ About
+### About
 
 Computer Science graduate (Second Honorary Degree) from Imam Abdulrahman Bin Faisal University. I design the schema, write the API and wire it into an interface people enjoy using. Currently a Network Engineer Trainee at Sraco, with full-stack internship experience from Capsule Tahawul.
 
-### 🚀 Featured work
+### Featured work
 
 <table>
 <tr>
@@ -53,6 +53,6 @@ Runs the daily Bing Rewards routine with human-paced searches. Five builds, plai
 </tr>
 </table>
 
-### 🧰 Tech I use
+### Tech I use
 
 <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/React-0ea5e9?style=for-the-badge&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/Node.js-5fa04e?style=for-the-badge&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/Express-334155?style=for-the-badge&logo=express&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Prisma-2d3748?style=for-the-badge&logo=prisma&logoColor=white"> <img src="https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white">
