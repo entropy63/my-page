@@ -18,40 +18,14 @@ Computer Science graduate (Second Honorary Degree) from Imam Abdulrahman Bin Fai
 
 ### Featured work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-**[StockFlow](https://github.com/entropy63/stockflow-erp)** · *Inventory & sales ERP*<br>
-JWT auth, 6-role access control, 17 REST endpoints, Zod validation and fixed-precision money.<br><br>
-<img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/React-0ea5e9?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white">
+<a href="https://github.com/entropy63/stockflow-erp"><img src="assets/card-stockflow.svg" alt="StockFlow" width="49%"></a> 
+<a href="https://github.com/entropy63/vr-gaming-glove"><img src="assets/card-vr-gloves.svg" alt="VR Gloves" width="49%"></a><br>
+<a href="https://github.com/entropy63/medication-reminder"><img src="assets/card-med-reminder.svg" alt="Med Reminder" width="49%"></a> 
+<a href="https://github.com/entropy63/reward-routine-automator"><img src="assets/card-reward-routine.svg" alt="Reward Routine Automator" width="49%"></a><br>
 
-</td>
-<td width="50%" valign="top">
-
-**[VR Gloves](https://github.com/entropy63/vr-gaming-glove)** · *Graduation project*<br>
-Immersive hand-interaction system for VR.<br><br>
-<img src="https://img.shields.io/badge/Hardware-475569?style=flat-square"> <img src="https://img.shields.io/badge/VR-8b5cf6?style=flat-square">
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Med Reminder](https://github.com/entropy63/medication-reminder)** · *Android app*<br>
-Accessible medication reminders with reliable alarms, dose tracking and no account needed.<br><br>
-<img src="https://img.shields.io/badge/Java-ea580c?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/Android-3ddc84?style=flat-square&logo=android&logoColor=white">
-
-</td>
-<td width="50%" valign="top">
-
-**[Reward Routine Automator](https://github.com/entropy63/reward-routine-automator)** · *Chrome extension*<br>
-Runs the daily Bing Rewards routine with human-paced searches. Five builds, plain JS to React.<br><br>
-<img src="https://img.shields.io/badge/Chrome%20MV3-4285f4?style=flat-square&logo=googlechrome&logoColor=white"> <img src="https://img.shields.io/badge/React-0ea5e9?style=flat-square&logo=react&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white">
-
-</td>
-</tr>
-</table>
+</div>
 
 ### Tech I use
 
