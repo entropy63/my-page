@@ -20,10 +20,10 @@ Computer Science graduate (Second Honorary Degree) from Imam Abdulrahman Bin Fai
 
 <div align="center">
 
-<a href="https://github.com/entropy63/stockflow-erp"><img src="assets/card-stockflow.svg" alt="StockFlow" width="49%"></a> 
-<a href="https://github.com/entropy63/vr-gaming-glove"><img src="assets/card-vr-gloves.svg" alt="VR Gloves" width="49%"></a><br>
-<a href="https://github.com/entropy63/medication-reminder"><img src="assets/card-med-reminder.svg" alt="Med Reminder" width="49%"></a> 
-<a href="https://github.com/entropy63/reward-routine-automator"><img src="assets/card-reward-routine.svg" alt="Reward Routine Automator" width="49%"></a><br>
+<a href="https://github.com/entropy63/stockflow-erp"><img src="assets/flat2-stockflow.svg" alt="StockFlow" width="49%"></a> 
+<a href="https://github.com/entropy63/vr-gaming-glove"><img src="assets/flat2-vr-gloves.svg" alt="VR Gloves" width="49%"></a><br>
+<a href="https://github.com/entropy63/medication-reminder"><img src="assets/flat2-med-reminder.svg" alt="Med Reminder" width="49%"></a> 
+<a href="https://github.com/entropy63/reward-routine-automator"><img src="assets/flat2-reward-routine.svg" alt="Reward Routine Automator" width="49%"></a><br>
 
 </div>
 
